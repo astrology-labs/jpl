@@ -1,6 +1,6 @@
-[![Go Reference](https://pkg.go.dev/badge/github.com/mshafiee/jpl.svg)](https://pkg.go.dev/github.com/mshafiee/jpl)
+[![Go Reference](https://pkg.go.dev/badge/github.com/astrology-labs/jpl.svg)](https://pkg.go.dev/github.com/astrology-labs/jpl)
 ![Coverage](https://img.shields.io/badge/Coverage-48.1%25-yellow)
-[![Go Report Card](https://goreportcard.com/badge/github.com/mshafiee/jpl)](https://goreportcard.com/report/github.com/mshafiee/jpl)
+[![Go Report Card](https://goreportcard.com/badge/github.com/astrology-labs/jpl)](https://goreportcard.com/report/github.com/astrology-labs/jpl)
 # JPL Ephemeris Reader for Go
 
 This Go library allows you to read and interpret the Jet Propulsion Laboratory (JPL) planetary ephemerides binary data files. It supports calculations of positions and velocities of celestial bodies within the solar system.
@@ -18,13 +18,13 @@ This Go library allows you to read and interpret the Jet Propulsion Laboratory (
 To use this library in your project, import it as follows:
 
 ```go
-import "github.com/mshafiee/jpl"
+import "github.com/astrology-labs/jpl"
 ```
 
 Ensure Go is installed on your system. Install the library using:
 
 ```bash
-go get github.com/mshafiee/jpl
+go get github.com/astrology-labs/jpl
 ```
 
 ## Usage
@@ -48,7 +48,7 @@ package main
 
 import (
     "fmt"
-    "github.com/mshafiee/jpl"
+    "github.com/astrology-labs/jpl"
     "os"
 )
 
