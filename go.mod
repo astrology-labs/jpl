@@ -1,4 +1,4 @@
-module github.com/mshafiee/jpl
+module github.com/astrology-labs/jpl
 
 go 1.20
 

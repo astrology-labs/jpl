@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/mshafiee/jpl"
+	"github.com/astrology-labs/jpl"
 	"os"
 )
 
